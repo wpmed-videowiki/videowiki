@@ -63,6 +63,7 @@
 		"licence": "Lizenz",
 		"version": "Versioun",
 		"language": "Sprooch",
+		"loading_videos": "Är Artikelvideoe ginn aus der Gesamtheet vum Wësse vun der Mënschheet gelueden!",
 		"loading_videos_error": "Feeler beim Luede vun de Videoen! Probéiert wgl. méi spéit nach eng Kéier!"
 	},
 	"UploadFileInfoModal": {
@@ -85,6 +86,7 @@
 		"loading": "Lueden…",
 		"update": "Aktualiséieren",
 		"ok": "OK",
+		"loading_article": "Ären Artikel gëtt aus der Gesamtheet vum Wësse vun der Mënschheet gelueden!",
 		"loading_article_error": "Feeler beim Luede vum Artikel! Probéiert wgl. méi spéit nach eng Kéier!"
 	},
 	"Exporter": {
