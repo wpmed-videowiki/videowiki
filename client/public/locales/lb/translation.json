@@ -79,6 +79,9 @@
 		"file_already_exists": "Et gëtt schonn e Fichier mat dësem Numm. Probéiert wgl. en aneren Titel",
 		"upload_to_commons": "Op Commons eroplueden"
 	},
+	"HumanVoice": {
+		"audio_update_error": "Beim Eropluede vum Audio ass eppes schifgaangen, probéiert wgl. nach eng Kéier"
+	},
 	"Common": {
 		"cancel": "Ofbriechen",
 		"yes": "Jo",
